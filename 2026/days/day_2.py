@@ -2,8 +2,8 @@
 
 
 # Constants
-INPUT = '2026/resources/day_2_input.txt'
-TEST = '2026/resources/day_2_test.txt'
+INPUT = '2026/resources/day-2/day_2_input.txt'
+TEST = '2026/resources/day-2/day_2_test.txt'
 
 #############################################################################################################
 
